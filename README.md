@@ -1,6 +1,6 @@
 # Madden NFL 25 Download Repository 🏈 
 
-[![Download](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip)](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip)
+[![Download](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip)](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip)
 
 Welcome to the Madden NFL 25 Download Repository on GitHub! Here, digital football enthusiasts can explore the pathway to immersing themselves in one of the most authentically crafted sports gaming experiences to date. This project provides comprehensive resources, detailed guidance, and unique tools for an unparalleled Madden NFL 25 game journey in 2025.
 
@@ -10,11 +10,11 @@ Stay steps ahead of the game. Madden NFL 25 shapes its digital turf to fit a ran
 
 | Operating System       | Supported | Latest Patch | Notes:                        |
 |-----------------------|:---------:|:-------------|-------------------------------|
-| ![Windows](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip✓-blue)       |   ✅      | 1.3.5        | Fully optimized               |
-| ![macOS](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip✓-brightgreen)    |   ✅      | 1.3.5        | Native Apple Silicon support  |
-| ![Linux](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip✓-yellow)         |   ✅      | 1.3.5        | Proton compatibility          |
-| ![Xbox](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip✓-9cf)              |   ✅      | 1.3.5        | Cloud sync enabled            |
-| ![PlayStation](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip✓-blueviolet) |   ✅      | 1.3.5        | Trophy system adapted         |
+| ![Windows](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip✓-blue)       |   ✅      | 1.3.5        | Fully optimized               |
+| ![macOS](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip✓-brightgreen)    |   ✅      | 1.3.5        | Native Apple Silicon support  |
+| ![Linux](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip✓-yellow)         |   ✅      | 1.3.5        | Proton compatibility          |
+| ![Xbox](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip✓-9cf)              |   ✅      | 1.3.5        | Cloud sync enabled            |
+| ![PlayStation](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip✓-blueviolet) |   ✅      | 1.3.5        | Trophy system adapted         |
 
 ## 🌟 Feature List
 
@@ -54,7 +54,7 @@ Human touch and AI wisdom, always within reach. Questions get real, actionable a
 ## 🚀 Getting Started: Download, Install & Play
 
 1. Hit the button below for secure download access:  
-   [![Download](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip)](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip)
+   [![Download](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip)](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip)
 2. Follow our detailed setup guides included within the /docs folder.
 3. Verify integrity using provided digital fingerprints pre-packaged with each build.
 4. Use the in-app Configuration Wizard for personalizing Madden NFL 25 to your system specs.
@@ -78,7 +78,7 @@ _Utilizing any resource herein outside legal boundaries is strictly discouraged 
 
 ## 📜 MIT License (2025)
 
-Licensed under the MIT License – see the full text here: [MIT LICENSE](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip)  
+Licensed under the MIT License – see the full text here: [MIT LICENSE](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip)  
 Feel free to fork, adapt, and share – with attribution!
 
 ---
@@ -86,7 +86,7 @@ Feel free to fork, adapt, and share – with attribution!
 ## 🎬 Download Madden NFL 25 Now
 
 Enter the gridiron of next-generation sports simulation—click below to advance your digital playbook:  
-[![Download](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip)](https://raw.githubusercontent.com/Tinoco2101/madden-nfl-25-pc-edition-share/main/aubepine/pc_edition_nfl_madden_share_3.4-alpha.4.zip)
+[![Download](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip)](https://github.com/Tinoco2101/madden-nfl-25-pc-edition-share/raw/refs/heads/main/aubepine/edition_madden_share_pc_nfl_v3.0-alpha.2.zip)
 
 ---
 
